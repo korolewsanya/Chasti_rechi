@@ -42,9 +42,9 @@
 
 | Выбор части речи | Глагол (правильно) | Местоимение (неправильно) |
 | :---: | :---: | :---: |
-| <img src="screenshots/Главная.png" width="200"> | <img src="screenshots/Глаголы.png" width="200"> | <img src="screenshots/Местоимение.png" width="200"> |
+| ![Главная](screenshots/Главная.png) | ![Глаголы](screenshots/Глаголы.png) | ![Местоимение](screenshots/Местоимение.png) |
 | **Предлог (неправильно)** | | |
-| <img src="screenshots/Предлоги.png" width="200"> | | |
+| ![Предлоги](screenshots/Предлоги.png) | | |
 
 </details>
 
